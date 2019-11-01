@@ -1,4 +1,4 @@
-Run install script from here: https://www.odoo.yenthevg.com/installing-odoo-12-enterprise-ubuntu/
+Run install script from here: https://www.oocademy.com/v13.0/tutorial/installing-odoo-13-on-ubuntu-23
 
 Get https certificates from here: https://certbot.eff.org/lets-encrypt/ubuntubionic-nginx
 
